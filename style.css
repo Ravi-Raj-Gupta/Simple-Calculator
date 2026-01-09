@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Stack Sans Text", sans-serif;
+}
+
+body {
+    /* background-color: rgb(1, 1, 51); */
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    background-color: #0b1b3a;
+    background: linear-gradient(45deg, #000000 0%, #03045e 100%);
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    height: 90vh;
+    width: 55vh;
+    /* background-color: aqua; */
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 25px;
+    box-shadow: 2px 5px 18px #d0d0d07a ;
+    border: 1px solid rgba(141, 141, 141, 0.753);
+}
+
+input{
+    width: 47vh;
+    height: 11vh;
+    background: transparent;
+    text-align: right;
+    margin-bottom: 67px;
+    border-radius: 10px;
+    padding: 15px;
+    font-family: "Stack Sans Text", sans-serif;
+    background: transparent;
+    border: none;
+    font-size: 46px;
+    cursor: pointer;
+    color: white;
+    border: 1px solid rgba(128, 128, 128, 0.553);
+}
+
+button{
+    font-family: "Stack Sans Text", sans-serif;
+    height: 70px;
+    width: 70px;
+    border-radius: 15%;
+    margin: 8px;
+    font-weight: 800;
+    font-size: 29px;
+    box-shadow: 4px 5px 10px #d0d0d07a ;
+    /* background-color: #04052d; */
+    background-color: rgb(16, 9, 34);
+    color: white;
+    border: none;
+    cursor: pointer;
+    /* smooth transitions for hover/active states */
+    transition: background-color 180ms ease, transform 140ms ease, box-shadow 180ms ease, color 160ms ease;
+    will-change: transform, box-shadow;
+}
+
+
+
+.operator{
+    color: orange;
+}
+
+.operators{
+    background-color: rgb(255, 136, 0);
+    color: white;
+}
+
+/* Hover / active / focus styles for better interactivity */
+button:hover{
+    transform: translateY(-4px) scale(1.03);
+    /* slightly lighter background on hover */
+    background-color: rgba(170, 1, 255, 0.95);
+    box-shadow: 6px 8px 18px rgba(0,0,0,0.45);
+}
+
+button:active{
+    transform: translateY(0) scale(0.99);
+    box-shadow: 3px 4px 10px rgba(0,0,0,0.35);
+}
+
+button:focus{
+    outline: 3px solid rgba(255,255,255,0.08);
+    outline-offset: 3px;
+}
+
+/* Operator buttons: subtle colored hover */
+.operator:hover{
+    background-color: rgba(0, 0, 243, 0.867);
+    color: #ffd28a;
+}
+
+/* Equals button: stronger highlight */
+.operators:hover{
+    background-color: rgba(255,136,0,0.9);
+    color: white;
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 6px 10px 22px rgba(255,136,0,0.18);
+}
